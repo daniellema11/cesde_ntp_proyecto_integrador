@@ -1,7 +1,7 @@
 
-# [Nombre Oficial del Proyecto]
+# [Gestor de horarios cesde]
 
-[gestor de horarios cesde]
+
 
 ## Introducción / Contexto
 
@@ -15,28 +15,28 @@ Este documento explica el funcionamiento y alcance de la aplicación, detallando
 ## Objetivos
 
 **Objetivo General**  
-[Desarrollar una aplicación web para la gestión de horarios, enfocada en la asignación de clases y alertas en tiempo real.]
+Desarrollar una aplicación web para la gestión de horarios, enfocada en la asignación de clases y alertas en tiempo real.
 
 **Objetivos Específicos**  
-- [OE1 – Implementar un sistema de autenticación que garantice la seguridad y el control de acceso de los usuarios, diferenciando roles y aplicando medidas como autenticación en dos pasos.]  
-- [OE2 – Desarrollar una plataforma web que permita a los profesores gestionar sus horarios en tiempo real, incluyendo la creación, modificación y visualización de clases.]  
-- [OE3 – Implementar un sistema de notificaciones y alertas en tiempo real para mantener informados a los docentes sobre cambios en los horarios.]  
-- [OE4 – Integrar un módulo de soporte técnico basado en un chatbot que brinde asistencia a los usuarios y escale consultas a un administrador cuando sea necesario]  
+- OE1 – Implementar un sistema de autenticación que garantice la seguridad y el control de acceso de los usuarios, diferenciando roles y aplicando medidas como autenticación en dos pasos.
+- OE2 – Desarrollar una plataforma web que permita a los profesores gestionar sus horarios en tiempo real, incluyendo la creación, modificación y visualización de clases.
+- OE3 – Implementar un sistema de notificaciones y alertas en tiempo real para mantener informados a los docentes sobre cambios en los horarios. 
+- OE4 – Integrar un módulo de soporte técnico basado en un chatbot que brinde asistencia a los usuarios y escale consultas a un administrador cuando sea necesario 
 (Mínimo 3–5 objetivos específicos)
 
 ## Alcance del Proyecto (Scope)
 
 **Qué se va a desarrollar:**  
-- [Inicio de sesión: Garantiza la autenticación segura de los usuarios mediante credenciales y roles diferenciados. Se implementará con autenticación basada en correo y contraseña, con opción de autenticación en dos pasos.
+- Inicio de sesión: Garantiza la autenticación segura de los usuarios mediante credenciales y roles diferenciados. Se implementará con autenticación basada en correo y contraseña, con opción de autenticación en dos pasos.
 
 - Gestor de horario administrador y profesor: Permite tanto a los profesores como administradores crear, modificar, visualizar y compartir sus horarios en tiempo real mediante una interfaz web con calendario interactivo.
 
 -Notificaciones: Envió de alertas sobre cambios en los horarios mediante correo electrónico y notificaciones en la plataforma.
 
--Chatboot:Chatbot integrado en la plataforma para resolver dudas frecuentes de los usuarios sobre el sistema.]
+-Chatboot:Chatbot integrado en la plataforma para resolver dudas frecuentes de los usuarios sobre el sistema.
 
 **Qué NO se va a desarrollar en esta versión (fuera de alcance):**  
-- [Version movil o app movil]
+- Version movil o app movil
 
 ## Tecnologías y Herramientas (Tech Stack)
 
@@ -49,11 +49,10 @@ Este documento explica el funcionamiento y alcance de la aplicación, detallando
 
 | Nombre                  | Rol principal              | Usuario GitHub     |
 |-------------------------|----------------------------|--------------------|
-| [Daniel lema]           | Líder / Backend            | @[daniellema11]         |
-| [Leidys aparicio]       | Frontend Lead              | @[dianabello22]         |
-| [Alejandra correa]      | Backend / Base de datos    | @[alejacorrea]         |
-| [Nombre 4]              | [rol]                      | @[usuario]         |
-| ...                     | ...                        | ...                |
+| Daniel lema             | Líder / Backend            | @[daniellema11]    |
+| Leidys aparicio         | Frontend Lead              | @[dianabello22]    |
+| Alejandra correa        | Backend / Base de datos    | @[alejacorrea]     |
+
 
 ## Diagrama de Clases del Dominio (v1)
 
