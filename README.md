@@ -1,5 +1,5 @@
 
-# [Gestor de horarios cesde]
+# Gestor de horarios cesde
 
 aplicacion web que permite gestionar los horarios de clase de un instituto.
 
@@ -21,8 +21,7 @@ Desarrollar una aplicación web para la gestión de horarios, enfocada en la asi
 - OE1 – Implementar un sistema de autenticación que garantice la seguridad y el control de acceso de los usuarios, diferenciando roles y aplicando medidas como autenticación en dos pasos.
 - OE2 – Desarrollar una plataforma web que permita a los profesores gestionar sus horarios en tiempo real, incluyendo la creación, modificación y visualización de clases.
 - OE3 – Implementar un sistema de notificaciones y alertas en tiempo real para mantener informados a los docentes sobre cambios en los horarios. 
-- OE4 – Integrar un módulo de soporte técnico basado en un chatbot que brinde asistencia a los usuarios y escale consultas a un administrador cuando sea necesario 
-(Mínimo 3–5 objetivos específicos)
+- OE4 – Integrar un módulo de soporte técnico basado en un chatbot que brinde asistencia a los usuarios y escale consultas a un administrador cuando sea necesario.
 
 ## Alcance del Proyecto (Scope)
 
@@ -33,7 +32,7 @@ Desarrollar una aplicación web para la gestión de horarios, enfocada en la asi
 
 -Notificaciones: Envió de alertas sobre cambios en los horarios mediante correo electrónico y notificaciones en la plataforma.
 
--Chatboot:Chatbot integrado en la plataforma para resolver dudas frecuentes de los usuarios sobre el sistema.
+-Chatboot:Chatboot integrado en la plataforma para resolver dudas frecuentes de los usuarios sobre el sistema.
 
 **Qué NO se va a desarrollar en esta versión (fuera de alcance):**  
 - Version movil o app movil
@@ -49,9 +48,9 @@ Desarrollar una aplicación web para la gestión de horarios, enfocada en la asi
 
 | Nombre                  | Rol principal              | Usuario GitHub     |
 |-------------------------|----------------------------|--------------------|
-| Daniel lema             | Líder / Backend            | @[daniellema11]    |
-| Leidys aparicio         | Frontend Lead              | @[dianabello22]    |
-| Alejandra correa        | Backend / Base de datos    | @[alejacorrea]     |
+| Daniel lema             | Líder / Backend            | @daniellema11    |
+| Leidys aparicio         | Frontend Lead              | @dianabello22    |
+| Alejandra correa        | Backend / Base de datos    | @alejacorrea     |
 
 
 ## Diagrama de Clases del Dominio (v1)
