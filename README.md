@@ -1,7 +1,7 @@
 
 # [Gestor de horarios cesde]
 
-
+aplicacion web que permite gestionar los horarios de clase de un instituto.
 
 ## Introducción / Contexto
 
